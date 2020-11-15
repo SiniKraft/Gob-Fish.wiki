@@ -1,13 +1,18 @@
-# Welcome to the Gob Fish wiki!
+# Welcome to the Gob Fish wiki !
 
 In this game, you must eat a maximum of fishes.
 Don't touch the orange fishes, they are dangerous.
 
 ## Controls
-Use **W**,**S**,**A** and **D** to move around.
+Use **Arrow keys** to move around.
 You can stop the game at each moment using **ESCAPE** key.
 
 ## How to win
 In this game you can't win.
 The goal is to have the best score.
 You can dead if you haven't enough healths or if the time is elapsed.
+
+## How to play on Mac or Linux
+To play on Linux or Mac, download the main branch zip with the clone button (or click [here](https://github.com/SiniKraft/Gob-Fish/archive/main.zip)).
+Install python 3.0 + for your OS.
+Extract all the zip and execute Main.pyw. The restart function will not work.
